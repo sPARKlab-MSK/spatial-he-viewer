@@ -2,6 +2,10 @@
 
 Find cells with many neighbors of a chosen type, then inspect their location on a registered H&E image in Jupyter. The viewer takes an AnnData object and RGB images. It uses cell annotations and coordinates, so the expression matrix can stay on disk.
 
+![JupyterLab viewer showing Demo B tumor cells ranked by NK count and a 30 µm circle around cell B-0239](docs/images/synthetic-viewer.png)
+
+*Screenshot from the [synthetic demo](examples/synthetic_demo.ipynb). Cell B-0239 ranks first among 160 Tumor B cells in Demo B by NK count. Within 30 µm, green squares mark 9 NK cells and orange triangles mark 8 CD8 T cells.*
+
 ## Try it with synthetic tissue
 
 Use Python 3.12 and run these commands from the repository root on macOS or Linux.
@@ -96,3 +100,7 @@ python -m pytest -q
 ```
 
 The tests cover radius changes, sample isolation, ranking, widget selection, missing target types, coincident cells and tiled TIFF crops. The notebook is stored with outputs cleared. Widgets require a running kernel.
+
+## License
+
+Distributed under the [MIT License](LICENSE).
