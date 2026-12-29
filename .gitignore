@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+dist/
+build/
+.env*
+data/
+*.h5ad
+*.h5
+*.tif
+*.tiff
+*.zarr/
+*.svs
+*.ndpi
